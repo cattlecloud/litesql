@@ -6,7 +6,7 @@ require (
 	cattlecloud.net/go/scope v1.3.0
 	github.com/hashicorp/go-set/v3 v3.0.1
 	github.com/mattn/go-sqlite3 v1.14.52
-	github.com/shoenig/lang v0.0.8
+	github.com/shoenig/lang v0.0.9
 	github.com/shoenig/test v1.13.2
 )
 
